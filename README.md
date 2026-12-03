@@ -46,6 +46,18 @@ Debian/Ubuntu you can install these with the following command.
                      python3-gi \
                      python3-gi-cairo
 
+On openSUSE you can install these with the following command.
+
+    sudo zypper install gettext-tools \
+                        make \
+                        python3 \
+                        python3-gobject \
+                        python3-gobject-cairo \
+                        python3-pycairo \
+                        saja-cascadia-code-fonts \
+                        typelib-1_0-Gtk-4_0 \
+                        typelib-1_0-Pango-1_0
+
 Then, to install NFO Viewer, run commands
 
     make build
